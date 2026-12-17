@@ -101,7 +101,7 @@ For development with local source installs, use [development/](development/) ins
 
 ## Documentation
 
-Rendered documentation: **https://bluedynamics.github.io/plone-pgthumbor/**
+Rendered documentation: **https://plone-pgthumbor.cloudbrine.org/**
 
 - [Architecture](https://github.com/bluedynamics/plone-pgthumbor/blob/main/docs/sources/explanation/architecture.md) -- request flow, Thumbor integration design
 - [Security](https://github.com/bluedynamics/plone-pgthumbor/blob/main/docs/sources/explanation/security.md) -- three-layer access control model

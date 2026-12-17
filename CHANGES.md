@@ -2,6 +2,10 @@
 
 ## 0.7.3 (unreleased)
 
+- The documentation moved to https://plone-pgthumbor.cloudbrine.org/.
+  Old addresses redirect there.
+  The pages no longer load fonts or scripts from other servers.
+
 ## 0.7.2 (2026-10-25)
 
 - Fix: building a Thumbor URL no longer downloads the image blob.

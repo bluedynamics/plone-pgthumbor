@@ -43,6 +43,7 @@ target = "plone"
 [project.urls]
 Homepage = "https://github.com/bluedynamics/plone-pgthumbor"
 Repository = "https://github.com/bluedynamics/plone-pgthumbor"
+Documentation = "https://plone-pgthumbor.cloudbrine.org/"
 Changelog = "https://github.com/bluedynamics/plone-pgthumbor/blob/main/CHANGES.md"
 Issues = "https://github.com/bluedynamics/plone-pgthumbor/issues"
 

@@ -2,6 +2,13 @@
 
 ## 0.7.3 (unreleased)
 
+- The documentation moved to https://plone-pgthumbor.cloudbrine.org/.
+  Old addresses redirect there.
+  The pages no longer load fonts or scripts from other servers.
+
+- The documentation, the README and the package description carry the product name Cloudbrine Imagescaling.
+  The package name stays `plone.pgthumbor`.
+
 ## 0.7.2 (2026-10-25)
 
 - Fix: building a Thumbor URL no longer downloads the image blob.

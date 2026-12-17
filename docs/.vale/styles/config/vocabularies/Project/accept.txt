@@ -5,6 +5,8 @@ PostgreSQL
 Zope
 [Pp]ython
 Thumbor
+Cloudbrine
+Imagescaling
 Docker
 Sphinx
 Volto

@@ -2,7 +2,7 @@
     "name": "plone.pgthumbor",
     "short_name": "pgthumbor",
     "description": "Offload image scaling from Plone to Thumbor.",
-    "start_url": "/plone-pgthumbor/",
+    "start_url": "/",
     "display": "browser",
     "background_color": "#1a1a2e",
     "theme_color": "#8b5cf6",

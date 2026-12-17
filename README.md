@@ -1,5 +1,7 @@
 # plone-pgthumbor
 
+**Cloudbrine Imagescaling**, part of [Cloudbrine](https://cloudbrine.org/)
+
 Thumbor image scaling for Plone — replaces in-ZODB scales with Thumbor redirect URLs.
 
 Instead of generating and storing scaled images in ZODB annotations (via Pillow), this package intercepts Plone's image scaling and returns signed [Thumbor](https://www.thumbor.org/) URLs. Thumbor fetches the blob directly from PostgreSQL, scales on demand, and caches the result — no scaled image data ever enters ZODB, and nothing is decoded while a page is served.
@@ -101,7 +103,7 @@ For development with local source installs, use [development/](development/) ins
 
 ## Documentation
 
-Rendered documentation: **https://bluedynamics.github.io/plone-pgthumbor/**
+Rendered documentation: **https://plone-pgthumbor.cloudbrine.org/**
 
 - [Architecture](https://github.com/bluedynamics/plone-pgthumbor/blob/main/docs/sources/explanation/architecture.md) -- request flow, Thumbor integration design
 - [Security](https://github.com/bluedynamics/plone-pgthumbor/blob/main/docs/sources/explanation/security.md) -- three-layer access control model

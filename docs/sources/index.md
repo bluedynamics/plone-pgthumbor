@@ -1,6 +1,8 @@
-# plone.pgthumbor
+# Cloudbrine Imagescaling
 
 <!-- diataxis: landing -->
+
+`plone.pgthumbor` and its blob loader `zodb-pgjsonb-thumborblobloader` are part of [Cloudbrine](https://cloudbrine.org/).
 
 ```{image} _static/logo-400.png
 :alt: plone.pgthumbor logo

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "plone.pgthumbor"
 dynamic = ["version"]
-description = "Thumbor image scaling for Plone — replaces in-ZODB scales with Thumbor URLs"
+description = "Cloudbrine Imagescaling: Thumbor image scaling for Plone — replaces in-ZODB scales with Thumbor URLs"
 readme = "README.md"
 license = "GPL-2.0-only"
 requires-python = ">=3.12"

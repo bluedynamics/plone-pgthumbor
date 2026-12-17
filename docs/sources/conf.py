@@ -2,7 +2,8 @@
 
 # -- Project information -----------------------------------------------------
 
-project = "plone.pgthumbor"
+project = "Cloudbrine Imagescaling · plone.pgthumbor"
+html_title = project
 copyright = "2026, Klein & Partner KG"  # noqa: A001
 author = "Jens Klein and contributors"
 release = "0.7.2"

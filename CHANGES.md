@@ -9,6 +9,8 @@
 - The documentation, the README and the package description carry the product name Cloudbrine Imagescaling.
   The package name stays `plone.pgthumbor`.
 
+- The sdist no longer ships the vendored Mermaid and font files of the documentation.
+
 ## 0.7.2 (2026-10-25)
 
 - Fix: building a Thumbor URL no longer downloads the image blob.
